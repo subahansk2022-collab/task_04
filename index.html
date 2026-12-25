@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width" initial-scale="1.8">
+        <title>Task 04</title>
+    </head>
+    <body>
+        <form>
+            <fieldset>
+                <legend>Personal Information</legend>
+
+                <label for="name">Full Name</label>
+                <input type="text" name="name" id="name" placeholder="Enter Your Name"><br><br>
+
+                <label for="email">Email</label>
+                <input type="email" name="email" id="email" placeholder="Enter Your Email"><br><br>
+
+                <label for="password">Password</label>
+                <input type="password" name="password" id="password" placeholder="Enter Your Password"><br><br>
+
+                <label for="mobile number">Mobile Number</label>
+                <input type="tel" name="mobile number" id="mobile number" placeholder="Enter Your Mobile Number"><br><br>
+
+                <label for="dob">Date Of Birth</label>
+                <input type="date" name="dob" id="dob" placeholder="Enter Your Date of Birth"><br><br>
+
+                <label for="gender">Gender</label><br><br>
+                <input type="radio" name="gender">
+                <label>Male</label>
+                <input type="radio" name="gender">
+                <label>Female</label>
+                <input type="radio" name="gender">
+                <label>Other</label>
+            </fieldset>
+            <fieldset>
+                <legend>Educational Information</legend>
+                <label for="course">Select Course</label>
+                <select name="course" id="course">
+                    <option value="html">HTML</option>
+                    <option value="css">CSS</option>
+                    <option value="js">Javascript</option>
+                    <option value="tailwind">Tailwind CSS</option>
+                    <option value="react">Reactjs</option>
+                </select><br><br>
+
+                <label>Skills</label><br><br>
+                <input type="checkbox" id="html"><label for="html">HTML</label>
+
+                <input type="checkbox" id="css"><label for="css">CSS</label>
+
+                <input type="checkbox" id="js"><label for="js">Javascript</label>
+
+                <input type="checkbox" id="tailwind"><label for="tailwind">Tailwind CSS</label>
+
+                <input type="checkbox" id="react"><label for="react">Reactjs</label><br><br>
+
+                <label>Upload Profile Photo</label><br><br>
+                <input type="file" multiple><br><br>
+
+                <label for="address">Address</label>
+                <textarea name="address" id="address" minlength="10" maxlength="20"></textarea>
+            </fieldset><br><br>
+            <input type="checkbox" id="condition"><label for="condition">I agree the terms and conditions</label><br><br>
+
+            <input type="submit" value="Submit">
+            <input type="reset" value="Reset">
+        </form>
+    </body>
+</html>
